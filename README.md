@@ -48,11 +48,11 @@ Key columns include:
 
  Key Deliverables
 
- ✔ Cleaned Dataset
+ Cleaned Dataset
 
 Organized and prepared for analysis.
 
- ✔ Pivot Tables
+  Pivot Tables
 
 Built pivot tables to summarize:
 
@@ -61,7 +61,7 @@ Built pivot tables to summarize:
 * Spending by season
 * Revenue by location
 
-✔ Interactive Excel Dashboard
+ Interactive Excel Dashboard
 
 The dashboard visualizes:
 
@@ -101,7 +101,7 @@ The dashboard visualizes:
 * PayPal, Credit Card, and Debit Card are the most commonly used payment methods.
 * Bank Transfer and Cash are used less frequently, highlighting a strong shift toward digital payments.
 
-### 6. Discount and Subscription Impact
+6. Discount and Subscription Impact
 
 * Customers who use discounts contribute significantly to the total purchase amount.
 * Subscribed customers tend to spend more, indicating stronger retention and loyalty.
