@@ -1,6 +1,6 @@
 Customer Shopping Behavior Analysis
 
-Tool Used: Microsoft Excel
+Tool Used: Microsoft Excel.       
 Dataset: shopping_trends_updated
 
  Project Overview
