@@ -143,36 +143,6 @@ Business Recommendations
 * Review pricing, product quality, and placement for Outerwear.
 * Introduce new styles or trend-aligned products to increase customer interest.
 
- Business Recommendations
-
-Product & Marketing Strategy
-
-Focus marketing campaigns on Clothing and Accessories, especially during Fall and Winter.
-
-Promote mid-range priced products, as this aligns with the average purchase amount.
-
-Customer Segmentation
-
-Target ages 28-57 for loyalty programs and personalized marketing, as this is the main spending group.
-
-Consider gender-targeted promotions based on product preference trends.
-
-Payment & Checkout Optimization
-
-Strengthen support for PayPal and Cash, but also incentivize digital payments for efficiency.
-
-Introduce offers for credit/debit card usage to encourage online transactions.
-
-Subscription Growth
-
-Launch campaigns to convert non-subscribed customers to subscribers with incentives like discounts, early access to sales, or loyalty points.
-
-Inventory Planning
-
-Stock more Clothing and Accessories for high-demand seasons (Fall/Winter).
-
-Reduce overstock for Outerwear, which is less popular.
-
 Conclusion
 
 This project demonstrates how Excel can be used to analyze customer shopping behavior, uncover business insights, and guide data-driven decisions for improved sales and retention.
